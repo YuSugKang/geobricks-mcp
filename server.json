@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YuSugKang/geobricks-mcp",
+  "title": "GEO Bricks Product Catalog MCP",
+  "description": "Read-only remote MCP server for structured product specs, use cases, and FAQs on geobricks.kr.",
+  "websiteUrl": "https://geobricks.kr",
+  "repository": {
+    "url": "https://github.com/YuSugKang/geobricks-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.geobricks.kr/api/v1/mcp"
+    }
+  ]
+}
